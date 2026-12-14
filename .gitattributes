@@ -1,0 +1,6 @@
+* text=auto
+*.csv -text
+*.cmd text eol=crlf
+mvnw text eol=lf
+*.db binary
+*.png binary
